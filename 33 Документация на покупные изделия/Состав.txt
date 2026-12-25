@@ -1,0 +1,35 @@
+﻿Документация на покупные изделия видеорегистратора ВИДАР (ЛФХР.466000.001) и платы контроллера (ЛФХР.468332.001)
+Имя файла — позиционное обозначение по перечню элементов ЛФХР.468332.001ПЭ3 или позиция по спецификации ЛФХР.466000.001, изготовитель, артикул.
+
+Плата контроллера
+  A2                  A2_Luckfox_Pico_Max_schematic.pdf     Luckfox Pico Max: схема модуля
+  A2                  A2_Luckfox_Pico_Max_silkscreen.pdf    Luckfox Pico Max: расположение элементов
+  A2                  A2_Rockchip_RV1106_Datasheet.pdf      СнК Rockchip RV1106: паспорт
+  A3                  A3_Silvertel_Ag9905M.pdf              Silvertel Ag9905M (паспорт серии Ag9900)
+  A4                  A4_Luckfox_SC3336_Camera_B.pdf        Luckfox SC3336 3MP Camera (B): габаритный чертёж
+  C1                  C1_YAGEO_CC1206KKX7RDBB102.pdf        YAGEO CC1206KKX7RDBB102 (серия 0,47...3 кВ)
+  C2, C3, C8          C2_C3_C8_YAGEO_CC0603KRX7R9BB104.pdf  YAGEO CC0603KRX7R9BB104 (серия X7R 6,3...250 В)
+  C4, C6              C4_C6_Panasonic_EEE-FK1C221P.pdf      Panasonic EEE-FK1C221P (серия FK)
+  C5, C7              C5_C7_Samsung_CL21A106KOQNNNE.pdf     Samsung CL21A106KOQNNNE (каталог)
+  FU1                 FU1_Littelfuse_0468001.NR.pdf         Littelfuse 0468001.NR (серия 468)
+  HL1                 HL1_WE_155124VS73200.pdf              Würth Elektronik 155124VS73200
+  R1                  R1_YAGEO_RC0603FR-07330RL.pdf         YAGEO RC0603FR-07330RL (серия RC_L)
+  SA1                 SA1_E-Switch_600SP1S3M1Q.pdf          E-Switch 600SP1S3M1Q (серия 600)
+  SB1                 SB1_CK_PTS645VL58-2_LFS.pdf           C&K PTS645VL58-2 LFS (серия PTS645)
+  VD1, VD2            VD1_VD2_MDD_SMAJ58A_SMAJ5.0A.pdf      MDD SMAJ58A, SMAJ5.0A (серия SMAJ)
+  XS1                 XS1_LINK-PP_LPJ4284CNLV.pdf           LINK-PP LPJ4284CNLV: чертёж и схема
+  XS2                 XS2_Amphenol_RJHSE_series.pdf         Amphenol RJHSE5080 (технические условия серии RJHSE)
+
+Видеорегистратор
+  поз. 2              поз.2_Kradex_Z4.pdf                   Корпус Kradex Z4: чертёж
+  поз. 6              поз.6_Panduit_MP528-C.pdf             Вилка RJ45 Panduit MP528-C
+  поз. 9              поз.9_3M_SJ5017.pdf                   Опора 3M Bumpon SJ5017
+  поз. 10             поз.10_Panduit_UTP28CH3.pdf           Шнур Panduit UTP28CH3
+
+Изделия без отдельного паспорта
+  плата, поз. 2, 3    Винты и шайбы М2 — ГОСТ 17473-80, ГОСТ 11371-78
+  плата, поз. 20      Стойка Würth Elektronik 970100244 — https://www.we-online.com
+  поз. 4, 5           Винты и шайбы 3 мм — ГОСТ 10621-80, ГОСТ 11371-78
+  поз. 7              Гайка-заклёпка 94020A343 — https://www.mcmaster.com/94020A343
+  поз. 8              Карта памяти microSDXC 64 ГБ — любого изготовителя с классом скорости не ниже U1
+  поз. 11             Этикетка 50 × 25 мм — любого изготовителя
