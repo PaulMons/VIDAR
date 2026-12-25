@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "VIDAR") (type "KiCad") (uri "${KIPRJMOD}/VIDAR.kicad_sym") (options "") (descr "Плата контроллера ВИДАР"))
+)

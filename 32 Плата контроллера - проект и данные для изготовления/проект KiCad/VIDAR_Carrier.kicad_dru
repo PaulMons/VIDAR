@@ -1,0 +1,10 @@
+(version 1)
+(rule "Изоляция входа PoE, 3 мм"
+	(constraint clearance (min 3.0mm))
+	(condition "A.hasNetclass('POE') && !B.hasNetclass('POE')"))
+(rule "Выводы XS1 и C1"
+	(constraint clearance (min 0.2mm))
+	(condition "A.Type != 'Zone' && B.Type != 'Zone' && (A.memberOfFootprint('XS1') || B.memberOfFootprint('XS1') || A.memberOfFootprint('C1') || B.memberOfFootprint('C1'))"))
+(rule "Подключение XS1"
+	(constraint clearance (min 0.2mm))
+	(condition "A.Type != 'Zone' && B.Type != 'Zone' && A.intersectsCourtyard('XS1') && B.intersectsCourtyard('XS1')"))

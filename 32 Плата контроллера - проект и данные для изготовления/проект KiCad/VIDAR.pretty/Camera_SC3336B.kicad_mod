@@ -1,0 +1,115 @@
+(footprint "Camera_SC3336B"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "e164bf3c-40ef-5301-9ae7-0b320c9c2ef1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Camera_SC3336B"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1c4ac4d-65b2-5f4f-841c-8c900aa7e8f2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "581f2539-2d13-4e6a-9f10-9d0c7f66c2b6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2fb99947-3ecf-4f85-b8f1-084120133c53")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -12.5 -12)
+		(end 12.5 12)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f1c2e74d-32ea-58d5-9c53-b48cc93181f0")
+	)
+	(pad "" np_thru_hole circle
+		(at -10.5 -10)
+		(size 2.2 2.2)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d746c0d7-b483-58e7-b9e7-e26559be0829")
+	)
+	(pad "" np_thru_hole circle
+		(at -10.5 3.5)
+		(size 2.2 2.2)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "05c12b68-a839-5991-9a41-b3061c505488")
+	)
+	(pad "" np_thru_hole circle
+		(at 10.5 -10)
+		(size 2.2 2.2)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "4a888a12-fd82-52d1-9b37-2cd772802300")
+	)
+	(pad "" np_thru_hole circle
+		(at 10.5 3.5)
+		(size 2.2 2.2)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "c5bbcfe3-d39f-5370-a70a-12a697188795")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/Camera_SC3336B.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/3d/FFC_150.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
